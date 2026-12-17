@@ -34,21 +34,22 @@
 3. `references/prompts/compliance_review.md`：交付或修改文案时必须执行。
 4. `references/knowledge/positioning.md`：业务、账号目的或人群不清时。
 5. `references/knowledge/ip_positioning.md`：内容生成任务定位门禁未通过，或用户需要 IP 定位诊断时。
-5. `references/knowledge/research.md`：账号定位或规划前需要竞品对标、痛点挖掘和市场调研时。
-6. `references/knowledge/topic_selection.md`：生成或筛选选题时。
-7. `references/knowledge/hooks.md`：设计钩子、开篇或检查正文兑现时。
-8. `references/knowledge/script_templates.md`：确定内容结构时。
-9. `references/knowledge/copywriting.md`：撰写或修改口播时。
-10. `references/knowledge/storyboarding.md`：设计分镜、信息画面或配音画面时。
-11. `references/knowledge/filming.md`：补充景别、构图、运镜、光线与设备要求时。
-12. `references/knowledge/editing.md`：制作字幕、音乐、音量、画幅和导出要求时。
-13. `references/knowledge/editing_advanced.md`：需要插图、音效、调色、蒙版、动画或关键帧时。
-14. `references/knowledge/publishing.md`：提供发布文案、话题、封面或账号运营建议时。
-15. `references/knowledge/sales_scripts.md`：撰写产品或服务销售脚本时。
-16. `references/knowledge/platform_operations.md`：复盘平台数据、查询规则或处理账号异常时。
-17. `references/knowledge/paid_promotion.md`：用户主动需要付费投放方案或复盘时。
-18. `references/knowledge/live_commerce.md`：用户主动需要直播策划、选品或直播话术时。
-19. 用户简报、业务资料、账号作品及本次提供的参考材料。
+6. `references/knowledge/research.md`：账号定位或规划前需要竞品对标、痛点挖掘和市场调研时。
+7. `references/knowledge/medical.md`：用户属于医疗健康行业时，先按细分科室与机构情况做行业适配。
+8. `references/knowledge/topic_selection.md`：生成或筛选选题时。
+9. `references/knowledge/hooks.md`：设计钩子、开篇或检查正文兑现时。
+10. `references/knowledge/script_templates.md`：确定内容结构时。
+11. `references/knowledge/copywriting.md`：撰写或修改口播时。
+12. `references/knowledge/storyboarding.md`：设计分镜、信息画面或配音画面时。
+13. `references/knowledge/filming.md`：补充景别、构图、运镜、光线与设备要求时。
+14. `references/knowledge/editing.md`：制作字幕、音乐、音量、画幅和导出要求时。
+15. `references/knowledge/editing_advanced.md`：需要插图、音效、调色、蒙版、动画或关键帧时。
+16. `references/knowledge/publishing.md`：提供发布文案、话题、封面或账号运营建议时。
+17. `references/knowledge/sales_scripts.md`：撰写产品或服务销售脚本时。
+18. `references/knowledge/platform_operations.md`：复盘平台数据、查询规则或处理账号异常时。
+19. `references/knowledge/paid_promotion.md`：用户主动需要付费投放方案或复盘时。
+20. `references/knowledge/live_commerce.md`：用户主动需要直播策划、选品或直播话术时。
+21. 用户简报、业务资料、账号作品及本次提供的参考材料。
 
 只有知识文件中的内容才能称为“方法库方法”。通用补充、事实核查、安全与合规边界要明确标注为系统规则，不冒充特定来源原话。
 

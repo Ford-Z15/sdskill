@@ -30,6 +30,7 @@ KNOWLEDGE_ORDER = [
     "positioning",
     "ip_positioning",
     "research",
+    "medical",
     "topic_selection",
     "hooks",
     "script_templates",
