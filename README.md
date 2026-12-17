@@ -4,7 +4,7 @@
 
 ## 背景
 
-本 Skill 的方法体系基于国内头部短视频博主培训课程提炼打造，覆盖从市场调研、账号定位、选题策划、脚本写作、分镜设计到拍摄剪辑、发布运营和风险审查的完整编导链路，共 17 个方法模块、125 条可执行方法。你不需要懂编导术语，智能体会把专业判断做完，你只需要回答关于自己业务的事实问题。
+本 Skill 的方法体系基于国内头部短视频博主培训课程提炼打造，覆盖从市场调研、账号定位、选题策划、脚本写作、分镜设计到拍摄剪辑、发布运营和风险审查的完整编导链路，共 17 个方法模块、127 条可执行方法。你不需要懂编导术语，智能体会把专业判断做完，你只需要回答关于自己业务的事实问题。
 
 ## 工作流程
 
@@ -45,7 +45,7 @@ skills/sdskill/
 ├── SKILL.md                  # 触发说明与执行入口，调用名 /sdskill
 ├── references/
 │   ├── prompts/              # 访谈、分析、主流程与合规审查
-│   └── knowledge/            # 17 个按需读取的方法模块，125 条方法
+│   └── knowledge/            # 17 个按需读取的方法模块，127 条方法
 ├── scripts/
 │   ├── check_copy.py         # 文案风险词初筛
 │   ├── check_update.py       # 版本自检（对比 GitHub 最新 Release）
@@ -98,7 +98,7 @@ unzip -o /tmp/sdskill.zip -d ~/.claude/skills/sdskill
 
 **方式二：单文件知识库版（推荐，无技能入口时用）**
 
-1. 下载专供 WorkBuddy 的合并文件 [sdskill-workbuddy.md](https://raw.githubusercontent.com/Ford-Z15/sdskill/main/workbuddy/sdskill-workbuddy.md)（包含全部流程、17 个知识模块和违禁词库，约 6.8 万字符）。
+1. 下载专供 WorkBuddy 的合并文件 [sdskill-workbuddy.md](https://raw.githubusercontent.com/Ford-Z15/sdskill/main/workbuddy/sdskill-workbuddy.md)（包含全部流程、17 个知识模块和违禁词库，约 7.0 万字符）。
 2. 在 WorkBuddy 创建智能体，把该文件**完整上传为知识库附件**。
 3. 把下面这段粘贴为自定义指令：
 
